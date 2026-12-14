@@ -11,10 +11,12 @@ Sign up at [Katcha](https://docs.katcha.eu/) to get your sitekey today. You need
 You can install this library via npm with:
 
 ```
-  npm i @katcha/angular
+npm install @katcha/angular
 ```
 
 ## Usage
+Import `KatchaAngularModule` from `@katcha/angular` and add it to your Angular module or standalone component imports.
+
 The requirement for usage are the siteـkey prop. The component will automatically include and load the Katcha  API library and append it to the body.
 
 ```
@@ -51,10 +53,10 @@ export class AppComponent {
 
 <lib-katcha-angular 
     #widget 
-    [site_key]="YOUR_SITE_KEY" 
+    site_key="YOUR_SITE_KEY"
     [callback]="callbackFunction"
     [rendered_callback]="renderCallback"
-    [invisible]=true  
+    [invisible]="true"
     [lang]="'en'"   
     [theme]="'dark'">
 </lib-katcha-angular>

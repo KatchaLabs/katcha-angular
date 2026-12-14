@@ -75,10 +75,10 @@ export class AppComponent {
 
 <lib-katcha-angular 
     #widget 
-    [site_key]="YOUR_SITE_KEY" 
+    site_key="YOUR_SITE_KEY"
     [callback]="callbackFunction"
     [rendered_callback]="renderCallback"
-    [invisible]=false  
+    [invisible]="false"
     [lang]="'en'"   
     [theme]="'dark'">
 </lib-katcha-angular>
@@ -123,16 +123,16 @@ export class AppComponent {
 ```javascript
 /// X.component.html
 
-<button on-click="renderCaptcha()">Load Captcha</button>
-<button on-click="resetCaptcha()">Reset Captcha</button>
+<button (click)="renderCaptcha()">Load Captcha</button>
+<button (click)="resetCaptcha()">Reset Captcha</button>
 
 <lib-katcha-angular 
     #widget 
-    [site_key]="YOUR_SITE_KEY" 
+    site_key="YOUR_SITE_KEY"
     [callback]="callbackFunction"
     [rendered_callback]="renderCallback"
     [expired_callback]="expireCallback"
-    [invisible]=true  
+    [invisible]="true"
     [lang]="'fa'"  
     [color]="'pink'"> 
 </lib-katcha-angular>
@@ -155,9 +155,9 @@ export class AppComponent {
   private widget!: KatchaAngularComponent;
 
   renderCaptcha() {
-    this.widget.execute().then((token:any)=>{
+    this.widget.execute().then(({ katcha_token }: { katcha_token: string }) => {
       //captcha solved
-      console.log(token);
+      console.log(katcha_token);
     })
   }
   resetCaptcha(){    
@@ -173,14 +173,14 @@ export class AppComponent {
 ```javascript
 /// X.component.html
 
-<button on-click="renderCaptcha()">Load Captcha</button>
-<button on-click="resetCaptcha()">Reset Captcha</button>
+<button (click)="renderCaptcha()">Load Captcha</button>
+<button (click)="resetCaptcha()">Reset Captcha</button>
 
 <lib-katcha-angular 
     #widget 
-    [site_key]="YOUR_SITE_KEY"
+    site_key="YOUR_SITE_KEY"
     [expired_callback]="expireCallback"
-    [invisible]=true  
+    [invisible]="true"
     [lang]="'fa'"  
     [color]="'pink'"> 
 </lib-katcha-angular>
