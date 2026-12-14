@@ -11,7 +11,7 @@ Sign up at [Katcha](https://docs.katcha.eu/) to get your sitekey today. You need
 You can install this library via npm with:
 
 ```javascript
-npm install /path/to/katcha-project/plugins/katcha-angular
+npm install @katcha/angular
 ```
 
 ## Usage
@@ -24,7 +24,7 @@ import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppComponent } from './app.component';
-import { KatchaAngularModule } from 'katcha-angular';
+import { KatchaAngularModule } from '@katcha/angular';
 
 @NgModule({
   declarations: [
@@ -44,7 +44,7 @@ export class AppModule { }
 ```javascript
 /// X.component.ts
 import { Component, ViewChild } from '@angular/core';
-import { KatchaAngularComponent } from 'katcha-angular';
+import { KatchaAngularComponent } from '@katcha/angular';
 
 @Component({
   selector: 'app-root',
@@ -91,7 +91,7 @@ export class AppComponent {
 /// X.component.ts
 
 import { Component, ViewChild, ElementRef } from '@angular/core';
-import { KatchaAngularComponent } from 'katcha-angular';
+import { KatchaAngularComponent } from '@katcha/angular';
 
 @Component({
   selector: 'app-root',
@@ -142,7 +142,7 @@ export class AppComponent {
 ```javascript
 /// X.component.ts
 import { Component, ViewChild } from '@angular/core';
-import { KatchaAngularComponent } from 'katcha-angular';
+import { KatchaAngularComponent } from '@katcha/angular';
 
 @Component({
   selector: 'app-root',

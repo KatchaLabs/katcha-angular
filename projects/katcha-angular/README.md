@@ -11,7 +11,7 @@ Sign up at [Katcha](https://docs.katcha.eu/) to get your sitekey today. You need
 You can install this library via npm with:
 
 ```
-  npm i katcha-angular 
+  npm i @katcha/angular
 ```
 
 ## Usage
@@ -20,7 +20,7 @@ The requirement for usage are the siteـkey prop. The component will automatical
 ```
 /// X.component.ts
 import { Component, ViewChild } from '@angular/core';
-import { KatchaAngularComponent } from 'katcha-angular';
+import { KatchaAngularComponent } from '@katcha/angular';
 
 @Component({
   selector: 'app-root',

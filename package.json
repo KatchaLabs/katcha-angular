@@ -1,6 +1,6 @@
 {
   "name": "katcha-angular",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -8,7 +8,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
-  "private": false,
+  "private": true,
   "dependencies": {
     "tslib": "^2.3.0"
   },

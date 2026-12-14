@@ -1,6 +1,8 @@
 {
-  "name": "katcha-angular",
-  "version": "0.3.3",
+  "name": "@katcha/angular",
+  "author": "Katcha",
+  "publishConfig": { "access": "public" },
+  "version": "0.3.4",
   "peerDependencies": {
     "@angular/common": ">=13.0.0",
     "@angular/core": ">=13.0.0"
